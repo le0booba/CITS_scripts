@@ -130,7 +130,7 @@ function Send-TextMessage {
     }
 }
 
-$makeWebhookUrl = "https://hook.eu1.make.com/msmorih35os2umdmntqge098vhho4ghy"
+$makeWebhookUrl = "https://..."
 $maxFileSize = 49 * 1024 * 1024
 $maxFileCount = 5
 $uploadDelaySeconds = 2
