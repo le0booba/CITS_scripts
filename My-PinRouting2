@@ -35,11 +35,10 @@
     "geosite:youtube",
     "geosite:telegram",
     "geosite:instagram",
-    "geosite:twitter"
+    "geosite:twitter",
+    "domain:whoer.net"
   ],
-  "ProxyIp": [
-    "172.67.70.188"
-  ],
+  "ProxyIp": []
   "BlockSites": [
     "geosite:torrent",
     "geosite:category-ads"
