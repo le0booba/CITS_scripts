@@ -1,7 +1,7 @@
 {
-  "Name": "PinRouting Basic",
+  "Name": "My-PinRouting",
   "GlobalProxy": "true",
-  "UseChunkFiles": "false",
+  "UseChunkFiles": "true",
   "RemoteDNSType": "DoH3",
   "RemoteDNSDomain": "https://dns.quad9.net/dns-query",
   "RemoteDNSIP": "9.9.9.9",
@@ -17,13 +17,33 @@
   },
   "RouteOrder": "block-proxy-direct",
   "DirectSites": [
+    "geosite:private",
     "geosite:apple-push",
-    "geosite:android-push"
+    "geosite:android-push",
+    "geosite:apple-update",
+    "geosite:google-play",
+    "geosite:category-ru",
+    "geosite:whitelist",
+    "geosite:domains-geo-detect"
   ],
-  "DirectIp": [],
-  "ProxySites": [],
-  "ProxyIp": [],
-  "BlockSites": [],
+  "DirectIp": [
+    "geoip:private",
+    "geoip:direct"
+  ],
+  "ProxySites": [
+    "geosite:category-geoblock-ru",
+    "geosite:youtube",
+    "geosite:telegram",
+    "geosite:instagram",
+    "geosite:twitter"
+  ],
+  "ProxyIp": [
+    172.67.70.188
+  ],
+  "BlockSites": [
+    "geosite:torrent",
+    "geosite:category-ads"
+  ],
   "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false"
