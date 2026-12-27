@@ -38,7 +38,7 @@
     "geosite:twitter"
   ],
   "ProxyIp": [
-    172.67.70.188
+    "172.67.70.188"
   ],
   "BlockSites": [
     "geosite:torrent",
